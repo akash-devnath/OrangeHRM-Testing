@@ -1,2 +1,166 @@
-# OrangeHRM-Testing
+# OrangeHRM – Web Application Testing
 
+## Project Overview
+
+This project focuses on testing the OrangeHRM web application to evaluate its functionality, user interactions, input validation and overall application behaviour.
+
+The project demonstrates practical software QA activities, including manual testing, test documentation, defect reporting, API testing and UI automation.
+
+**Application:** [OrangeHRM Demo](https://opensource-demo.orangehrmlive.com/)
+
+**Testing Tools:** Jira, Postman, Selenium WebDriver, Python, GitHub
+
+**Environment:** Windows | Google Chrome
+
+---
+
+## Project Objectives
+
+- Evaluate the functionality of different OrangeHRM modules.
+- Identify unexpected application behaviour and potential defects.
+- Perform positive and negative testing on application features.
+- Design and execute test cases.
+- Document test results and reproducible defects.
+- Perform REST API testing using Postman.
+- Automate selected UI test cases using Selenium WebDriver.
+
+---
+
+## Application Modules
+
+The following modules are included in the testing scope:
+
+| Module | Testing Areas |
+|---|---|
+| Login | Authentication and input validation |
+| Dashboard | Navigation and UI functionality |
+| PIM | Employee creation, search and management |
+| Admin | User management and account validation |
+| Leave | Leave applications and management |
+
+---
+
+## Testing Approach
+
+### 1. Manual Testing
+
+**Status: Completed**
+
+Manual testing documentation and initial application exploration have been completed.
+
+Testing activities include:
+
+- Functional Testing
+- Exploratory Testing
+- UI Testing
+- Positive and Negative Testing
+- Form Validation
+- Employee Management Testing
+- User Management Testing
+- Test Documentation and Bug Reporting
+
+### 2. API Testing
+
+**Status: In Progress**
+
+API testing is being performed using Postman.
+
+Planned testing activities:
+
+- GET, POST, PUT, PATCH and DELETE requests.
+- HTTP status code validation.
+- JSON response validation.
+- Request and response verification.
+- Positive and negative API testing.
+
+### 3. UI Automation Testing
+
+**Status: In Progress**
+
+UI automation is being developed using Selenium WebDriver with Python.
+
+Planned automation coverage:
+
+- Login functionality.
+- Invalid login credentials.
+- Form validation.
+- Employee search.
+- Selected application workflows.
+
+---
+
+## Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Jira | Test management and task tracking |
+| Postman | REST API testing |
+| Selenium WebDriver | Browser automation |
+| Python | Automation scripting |
+| Google Chrome | Browser testing |
+| Git & GitHub | Version control and project documentation |
+
+---
+
+## Repository Structure
+
+```text
+OrangeHRM-Testing/
+│
+├── Bug-Reports/
+│
+├── Evidences/
+│
+├── Test-Cases/
+│
+├── Test-Execution/
+│
+├── Test-Plan/
+│
+├── Test-Scenario/
+│
+└── README.md
+```
+
+---
+
+## Project Documentation
+
+| Document | Description |
+|---|---|
+| Test Plan | Testing objectives, scope and approach |
+| Test Scenarios | Identified testing scenarios |
+| Test Cases | Detailed test steps and expected results |
+| Bug Reports | Documented application defects |
+| Test Execution | Test execution results |
+| Evidences | Screenshots and supporting testing evidence |
+
+---
+
+## Learning Outcomes
+
+- Understanding practical software testing workflows.
+- Designing and executing test cases.
+- Identifying and documenting application defects.
+- Using Jira for test activity management.
+- Performing API validation using Postman.
+- Automating browser interactions using Selenium and Python.
+
+---
+
+## Project Status
+
+| Workstream | Status |
+|---|---|
+| Manual Testing | Completed |
+| Test Documentation | Completed |
+| API Testing | In Progress |
+| Selenium Automation | In Progress |
+
+---
+
+**Project Type:** Software Quality Assurance / Web Application Testing
+
+**Application Under Test:** OrangeHRM Demo
+
+**Repository:** OrangeHRM Web Application Testing Portfolio
