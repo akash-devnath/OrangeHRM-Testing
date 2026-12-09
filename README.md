@@ -124,28 +124,6 @@ Performed UI automation testing on the OrangeHRM demo application using Selenium
 
 ---
 
-## Repository Structure
-
-```text
-OrangeHRM-Testing/
-│
-├── Bug-Reports/
-│
-├── Evidences/
-│
-├── Test-Cases/
-│
-├── Test-Execution/
-│
-├── Test-Plan/
-│
-├── Test-Scenario/
-│
-└── README.md
-```
-
----
-
 ## Project Documentation
 
 | Document | Description |
