@@ -1,0 +1,28 @@
+$kind: http-request
+url: https://jsonplaceholder.typicode.com/users
+method: GET
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response is an array\", function () {\r
+
+      \    pm.expect(pm.response.json()).to.be.an(\"array\");\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response contains 10 users\", function () {\r
+
+      \    pm.expect(pm.response.json()).to.have.lengthOf(10);\r
+
+      });"
+    language: text/javascript
+order: 1000
