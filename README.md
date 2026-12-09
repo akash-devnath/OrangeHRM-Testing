@@ -61,17 +61,35 @@ Testing activities include:
 
 ### 2. API Testing
 
-**Status: In Progress**
+## API Testing – Postman
 
-API testing is being performed using Postman.
+Performed API testing using Postman to validate employee data retrieval and practise common HTTP methods.
 
-Planned testing activities:
+**Testing Activities:**
+- Tested GET requests to retrieve employee data from OrangeHRM.
+- Practised POST, PUT and DELETE requests using JSONPlaceholder.
+- Validated HTTP status codes, response time, JSON structure and employee data.
+- Implemented seven automated API assertions using Postman test scripts.
+- Tested API authentication and handled expired session responses.
 
-- GET, POST, PUT, PATCH and DELETE requests.
-- HTTP status code validation.
-- JSON response validation.
-- Request and response verification.
-- Positive and negative API testing.
+**Tools:** Postman, REST API, JSON, HTTP Methods
+
+**API Testing Report:** [View API Testing Report](API-Testing/API-Test-Report.md)
+
+---
+
+## Project Structure
+
+```text
+OrangeHRM-Testing/
+├── API-Testing/
+│   ├── API-Test-Report.md
+│   └── OrangeHRM-API-Testing.postman_collection.json
+├── Manual-Testing/
+├── Automation-Testing/
+├── Screenshots/
+└── README.md
+```
 
 ### 3. UI Automation Testing
 
