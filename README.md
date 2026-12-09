@@ -93,17 +93,21 @@ OrangeHRM-Testing/
 
 ### 3. UI Automation Testing
 
-**Status: In Progress**
+*## Automation Testing – Selenium with Python
 
-UI automation is being developed using Selenium WebDriver with Python.
+Performed UI automation testing on the OrangeHRM demo application using Selenium WebDriver and Python.
 
-Planned automation coverage:
+**Testing Activities:**
+- Automated login with valid credentials.
+- Verified rejection of invalid login credentials.
+- Tested empty username and password validations.
+- Verified password masking and login button functionality.
+- Checked successful dashboard navigation.
+- Created and executed 7 Selenium test scripts.
 
-- Login functionality.
-- Invalid login credentials.
-- Form validation.
-- Employee search.
-- Selected application workflows.
+**Tools:** Python, Selenium WebDriver, Google Chrome
+
+**Automation Test Report:** [View Selenium Test Report](Automation-Testing/Test-Execution-Report.md)
 
 ---
 
@@ -172,8 +176,8 @@ OrangeHRM-Testing/
 |---|---|
 | Manual Testing | Completed |
 | Test Documentation | Completed |
-| API Testing | In Progress |
-| Selenium Automation | In Progress |
+| API Testing | Completed |
+| Selenium Automation | Completed |
 
 ---
 
