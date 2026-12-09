@@ -1,0 +1,7 @@
+# Postman local workspace and session data
+.postman/
+postman/
+
+# Temporary Postman exports
+API-Testing/OrangeHRM API Testing Copy/
+
