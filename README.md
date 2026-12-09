@@ -176,8 +176,8 @@ OrangeHRM-Testing/
 |---|---|
 | Manual Testing | Completed |
 | Test Documentation | Completed |
-| API Testing | Completed |
-| Selenium Automation | Completed |
+| API Testing | In Progress |
+| Selenium Automation | In Progress |
 
 ---
 
