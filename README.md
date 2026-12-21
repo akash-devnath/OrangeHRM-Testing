@@ -154,12 +154,12 @@ Performed UI automation testing on the OrangeHRM demo application using Selenium
 |---|---|
 | Manual Testing | Completed |
 | Test Documentation | Completed |
-| API Testing | In Progress |
-| Selenium Automation | In Progress |
+| API Testing | Completed |
+| Selenium Automation | Completed |
 
 ---
 
-**Project Type:** Software Quality Assurance / Web Application Testing
+**Project Type:**  Web Application Testing
 
 **Application Under Test:** OrangeHRM Demo
 
